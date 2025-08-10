@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan Quiz Adventure! 🇵🇰</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="welcome-content">
+                <h1 class="title">🇵🇰 Pakistan Quiz Adventure! 🇵🇰</h1>
+                <div class="flag-animation">
+                    <div class="flag-stripe green"></div>
+                    <div class="flag-stripe white"></div>
+                    <div class="flag-stripe green"></div>
+                    <div class="moon-star">☪️</div>
+                </div>
+                <p class="subtitle">Learn about Pakistan while having fun!</p>
+                <button id="start-btn" class="btn btn-primary">Start Quiz! 🚀</button>
+                <div class="features">
+                    <div class="feature">🎯 10 Fun Questions</div>
+                    <div class="feature">🏆 Earn Points</div>
+                    <div class="feature">🎨 Beautiful Graphics</div>
+                    <div class="feature">📚 Learn & Play</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="score-display">
+                    <span class="score-label">Score:</span>
+                    <span id="score" class="score-value">0</span>
+                </div>
+                <div class="question-counter">
+                    Question <span id="current-question">1</span> of <span id="total-questions">10</span>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <h2 id="question-text" class="question-text"></h2>
+                <div id="options-container" class="options-container"></div>
+            </div>
+
+            <div class="feedback-container">
+                <div id="feedback" class="feedback"></div>
+                <button id="next-btn" class="btn btn-secondary" style="display: none;">Next Question ➡️</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="results-content">
+                <h2 class="results-title">🎉 Quiz Complete! 🎉</h2>
+                <div class="final-score">
+                    <div class="score-circle">
+                        <span id="final-score">0</span>
+                        <span class="score-max">/10</span>
+                    </div>
+                </div>
+                <div class="score-message" id="score-message"></div>
+                <div class="achievement" id="achievement"></div>
+                <div class="action-buttons">
+                    <button id="play-again-btn" class="btn btn-primary">Play Again! 🔄</button>
+                    <button id="learn-more-btn" class="btn btn-secondary">Learn More About Pakistan 📚</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
